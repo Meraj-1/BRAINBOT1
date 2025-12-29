@@ -1,0 +1,28 @@
+{
+  "responses": {
+    "user_name": "john",
+    "what is ai": "Artificial Intelligence"
+  },
+  "history": [
+    {
+      "timestamp": "2025-12-30T05:15:08.594829",
+      "message": "My name is John"
+    },
+    {
+      "timestamp": "2025-12-30T05:15:22.139491",
+      "message": "what is 5 plus 3"
+    },
+    {
+      "timestamp": "2025-12-30T05:15:27.158982",
+      "message": "what time is it"
+    },
+    {
+      "timestamp": "2025-12-30T05:15:35.076131",
+      "message": "what time is it"
+    },
+    {
+      "timestamp": "2025-12-30T05:15:39.586876",
+      "message": "learn: what is AI | Artificial Intelligence"
+    }
+  ]
+}
